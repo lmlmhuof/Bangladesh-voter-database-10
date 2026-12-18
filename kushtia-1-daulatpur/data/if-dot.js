@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dot"]={"dotti":[248094],"dotto":[265495,13703]};

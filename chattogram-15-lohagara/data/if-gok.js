@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gok"]={"gokulo":[23084,707,269007]};

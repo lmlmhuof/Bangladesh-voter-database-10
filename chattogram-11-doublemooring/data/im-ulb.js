@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ulb"]={"ulba":[42061,1118]};

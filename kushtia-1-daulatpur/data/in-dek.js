@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dek"]={"dekhena":[317451,6776]};

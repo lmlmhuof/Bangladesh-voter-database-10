@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nof"]={"nofajo":[206013,19815],"nofiro":[343975]};

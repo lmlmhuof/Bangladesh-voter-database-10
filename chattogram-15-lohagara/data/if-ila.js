@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ila"]={"ilahobokosu":[12241],"ilahi":[37653,34587,103591,164250,72974,22352],"ilamo":[47010,75112,143062,8868,24371,75590],"ila":[53866,225041],"ilalamo":[70292],"ilahidado":[108857,100347],"ilaho":[113319,105197],"ilabokosu":[159667],"ilahadado":[270058],"ilabosoksu":[314400]};

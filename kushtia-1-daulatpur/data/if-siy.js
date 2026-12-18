@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:siy"]={"siyajo":[3944],"siyato":[63050],"siyajulo":[131478,144952],"siyabulo":[151579,161447,48675,21104],"siyado":[193179,99402],"siyarulo":[208516],"siyatulo":[215195,58617],"siyaro":[252056],"siyabo":[302832],"siyodo":[358664],"siyakoto":[401284]};

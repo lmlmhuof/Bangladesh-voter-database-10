@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lom"]={"lomano":[346403]};

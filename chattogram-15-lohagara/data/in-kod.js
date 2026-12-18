@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kod"]={"koderi":[65137],"kodorunnicha":[92329],"kodducho":[95802,21850,179991],"kodoro":[293371,6484,56226,1456,107189],"kodorunonnecha":[324908],"kodorunnecha":[503254]};

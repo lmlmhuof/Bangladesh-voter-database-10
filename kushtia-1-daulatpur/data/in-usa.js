@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usa"]={"usaima":[173416],"usano":[345342],"usama":[354341,48458,905],"usaiyyido":[393617]};

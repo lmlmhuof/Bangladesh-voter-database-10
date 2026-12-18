@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kba"]={"kbari":[26600,68220,29478,175041]};

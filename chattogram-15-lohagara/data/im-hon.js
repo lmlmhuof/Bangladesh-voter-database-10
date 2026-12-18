@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hon"]={"honufa":[1811,401,32894,83827,57769,16256,112753,67420,38394,53787,867,21021,11719],"honera":[42124],"honoda":[56383],"honose":[68932],"honojono":[124302],"hongosho":[124451],"honofa":[154513],"honcho":[174191],"hono":[300396],"honoji":[302244],"honda":[456850],"honojoni":[462105]};

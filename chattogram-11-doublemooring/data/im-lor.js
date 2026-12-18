@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lor"]={"loriya":[56166,17165]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:day"]={"dayomoddino":[89241,21035],"dayemo":[205477,63839],"dayesho":[274825],"dayeso":[311356],"dayonicho":[381128],"dayatulo":[387311]};

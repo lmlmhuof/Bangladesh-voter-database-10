@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fon"]={"foni":[18779,2365,99867,1999,30979,148287],"fonuoya":[34419],"fonindro":[62159,210999],"fonobala":[193130]};

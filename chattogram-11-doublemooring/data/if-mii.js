@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mii"]={"miiya":[106147,7337]};

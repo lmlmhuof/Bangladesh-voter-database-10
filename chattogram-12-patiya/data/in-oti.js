@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oti"]={"otisho":[12860,115081,12573,36076],"otindro":[158840]};

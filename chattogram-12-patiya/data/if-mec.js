@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mec"]={"mechero":[80998,84125]};

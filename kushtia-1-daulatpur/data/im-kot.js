@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kot"]={"kotingo":[4356],"kotela":[13914],"kotipa":[18521],"kotobhanu":[29259,35178,136782],"kotijano":[33515,56491,40561],"koti":[36603,96481,78097],"kotuno":[63648],"kotejano":[120011,34055,14497,46773,64571],"kotimono":[134493,394,396,19560,50342],"kotobanu":[135910,776],"kotu":[136030],"kotono":[274797]};

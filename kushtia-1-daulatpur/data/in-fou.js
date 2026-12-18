@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fou"]={"foujiya":[15940,88233,12297,17069,15455,184039,24878]};

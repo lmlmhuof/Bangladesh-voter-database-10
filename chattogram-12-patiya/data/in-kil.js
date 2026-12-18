@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kil"]={"kilotono":[102766,22222,31759,141596],"kiltono":[211250,87349]};

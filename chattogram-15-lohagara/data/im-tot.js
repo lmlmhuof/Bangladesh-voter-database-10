@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tot"]={"totala":[92589],"toti":[277981,56751],"tota":[361148]};

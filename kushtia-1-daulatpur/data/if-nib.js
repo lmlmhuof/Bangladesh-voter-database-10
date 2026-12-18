@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nib"]={"nibaro":[13111,175561,335,8509,1927,86029],"nibaso":[20701],"nibarono":[57295,47541],"nibhajo":[129444,128076,137579],"nibulo":[288297],"nibajo":[327129,167]};

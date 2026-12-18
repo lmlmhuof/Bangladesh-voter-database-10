@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lai"]={"lairoddi":[3180],"laiyebo":[91460],"laiso":[106868],"laifo":[118482],"laijolo":[237867],"laito":[253523],"laipo":[399001]};

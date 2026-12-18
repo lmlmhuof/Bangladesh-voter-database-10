@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bhe"]={"bheluya":[2235,24897,9529,11929,1698,14202,58800,54330,28913],"bhenocha":[37495,80671,72790],"bhetta":[47616,27835,105013],"bhella":[110156],"bheloba":[129475],"bhetota":[188791],"bhelloba":[209664],"bheloya":[232442],"bhelluya":[253760],"bhellaba":[296126]};

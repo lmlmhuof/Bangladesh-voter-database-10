@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:esh"]={"eshado":[12480,94251],"eshorako":[26820],"esha":[31859,273101],"eshako":[75750,36318],"eshareko":[100188,157,194990,40779],"eshadulo":[269184],"esharo":[289782],"eshobaro":[297774],"esharoto":[354824],"eshokandoro":[401877],"eshorato":[460956,1071],"esharato":[482843]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tat"]={"tati":[353622,45,25567,64827]};

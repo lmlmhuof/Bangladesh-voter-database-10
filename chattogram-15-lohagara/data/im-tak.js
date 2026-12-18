@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tak"]={"takooya":[44236,294193],"takolima":[212258],"takiyatulo":[225242],"takuya":[325404],"taki":[387455],"takooyara":[405342],"takoya":[461465]};

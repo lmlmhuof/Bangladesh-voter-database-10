@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ema"]={"emamulo":[1339,93800],"emano":[51231],"emadadulo":[58110,84054],"emanulo":[80507],"emaroto":[105324,200491,80913],"emarotullaho":[106162],"emadulo":[113630,39914,15786,231762,91],"emarotulla":[119864,5651],"emajuddino":[139304],"emajo":[182387,31216,27298],"emadodulo":[284591],"emajouddino":[395922]};

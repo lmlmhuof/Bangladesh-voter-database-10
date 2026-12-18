@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lon"]={"longgindoro":[3939],"lonini":[29745],"lonarayono":[138473],"lona":[179439]};

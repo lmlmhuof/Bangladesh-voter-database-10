@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eis"]={"eiso":[107452,5675]};

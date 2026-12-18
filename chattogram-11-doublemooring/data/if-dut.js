@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dut"]={"duttaro":[85837,236510,97050]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ayt"]={"aytaro":[2534,17326,136058,76440,11028,29613,118786],"aytara":[281258]};

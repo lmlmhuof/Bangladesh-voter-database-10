@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tri"]={"trimono":[5541],"trishona":[81392],"tribashi":[197183],"trishna":[201830,55877,63530,11794,9032,18547],"tripti":[238072,141267,15741],"tripini":[268855],"tribini":[269088],"triptiyara":[321895,19764]};

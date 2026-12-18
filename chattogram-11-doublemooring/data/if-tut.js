@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tut"]={"tuta":[26815,370259],"tutorochingo":[93919],"tuturo":[172099],"tutiburo":[196778,102313],"tutulo":[245688,23918,121811],"tutrosingo":[317164],"tutamboro":[409650],"tutaro":[416318]};

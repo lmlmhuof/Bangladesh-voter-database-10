@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sup"]={"supodo":[78,2816,481,12075,57459,218466],"supinondi":[20440],"supiro":[78929,195684],"supilo":[109103,2101],"supango":[154759,177066],"supeno":[378337],"supirulo":[393391]};

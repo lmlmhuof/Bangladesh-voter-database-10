@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ppa"]={"ppabu":[118404,192602]};

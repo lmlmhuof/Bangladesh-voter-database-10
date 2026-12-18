@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:roi"]={"roija":[40399,89083],"roimono":[168409,91159],"roinojano":[169607],"roisa":[281584]};

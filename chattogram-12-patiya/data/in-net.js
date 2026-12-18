@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:net"]={"netro":[2250,1909,56287],"neta":[98083],"neto":[104407],"netono":[172872]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:soa"]={"soaktaro":[104255]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dai"]={"daimono":[74552],"daiyano":[254621,22521,11757,10769,28498]};

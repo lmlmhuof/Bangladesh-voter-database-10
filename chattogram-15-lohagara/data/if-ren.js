@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ren"]={"rendro":[13070],"renu":[15533,36868,5659,11983,70511,7779,180,204,99790],"reno":[87229],"renubhushono":[187803],"rentaro":[226887],"rentu":[396527]};

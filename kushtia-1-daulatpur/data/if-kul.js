@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kul"]={"kulu":[91367,233164],"kulochano":[150851],"kulimuddino":[245737],"kulofaro":[350510],"kulomoto":[384412,769]};

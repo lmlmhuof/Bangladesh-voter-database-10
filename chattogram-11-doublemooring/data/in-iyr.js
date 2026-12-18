@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iyr"]={"iyra":[190150,91647]};

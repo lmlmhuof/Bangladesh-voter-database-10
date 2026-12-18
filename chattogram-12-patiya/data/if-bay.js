@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bay"]={"bayopodo":[7904],"bayojido":[8049],"bayejo":[22835,19302,276703],"bayecho":[26300,148853,16285,46377,86210,3078],"bayo":[195529],"bayeso":[275276]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ate"]={"atejano":[361,39357,204952],"atela":[54111],"atena":[58743,251190],"ateharo":[73361],"atemono":[93492],"atema":[151532,46294],"ateko":[272346],"ateruno":[299480]};

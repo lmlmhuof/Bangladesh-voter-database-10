@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tuf"]={"tufano":[33378,295631],"tufajjalo":[176976],"tufura":[184569],"tufannumo":[325891],"tufailo":[364665],"tufayelo":[425551],"tufajjulo":[432565],"tufa":[444003]};

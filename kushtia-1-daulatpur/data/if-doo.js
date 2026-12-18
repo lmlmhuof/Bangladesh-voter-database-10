@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doo"]={"dooyano":[48799,21782,25470]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:atm"]={"atmahimo":[157020,1108],"atmabo":[341657,23350]};

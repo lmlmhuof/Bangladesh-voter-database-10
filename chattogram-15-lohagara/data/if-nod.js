@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nod"]={"nodyobanoshi":[119151],"nodobhi":[161145,134488,7406],"nodiya":[173607,108237],"nodiso":[211719],"nodmipo":[364171]};

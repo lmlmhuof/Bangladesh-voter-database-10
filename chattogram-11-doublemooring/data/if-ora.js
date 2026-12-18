@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ora"]={"orayodulo":[1271,148301,86362],"oraidulla":[8992],"ora":[309040,27248,10238],"orajo":[374613]};

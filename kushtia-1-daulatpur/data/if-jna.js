@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jna"]={"jnano":[17942,5449,9193,35751,37897,20965],"jnaino":[288469]};

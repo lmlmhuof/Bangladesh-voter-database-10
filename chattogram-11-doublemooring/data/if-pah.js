@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pah"]={"paholoyano":[141298,104369],"paholano":[179633,135199,26115,19942,48289,18600,26291],"paholamo":[204925,118131],"pahaloyano":[323827],"paholayono":[363708],"paharo":[441078]};

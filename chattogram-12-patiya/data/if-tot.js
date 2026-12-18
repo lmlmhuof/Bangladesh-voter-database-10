@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tot"]={"tota":[21239,1800,43779,91910,149218],"totommoboro":[32025],"totamiya":[72869,30732],"totono":[194051,51835,20658,28019]};

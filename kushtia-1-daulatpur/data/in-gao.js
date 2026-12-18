@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gao"]={"gaochulo":[68324,29079,134590],"gaoso":[86125],"gaochiya":[161196],"gaouso":[261993]};

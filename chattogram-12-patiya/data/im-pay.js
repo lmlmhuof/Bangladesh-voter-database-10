@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pay"]={"payojama":[123483,79935,46349,13199],"payorunnecha":[133623],"payola":[140063],"payora":[251375]};

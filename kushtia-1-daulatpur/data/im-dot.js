@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dot"]={"dotto":[265495,13703]};

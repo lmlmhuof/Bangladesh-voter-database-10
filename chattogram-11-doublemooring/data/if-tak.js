@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tak"]={"takolukodaro":[102896],"taku":[141219],"takondo":[180023]};

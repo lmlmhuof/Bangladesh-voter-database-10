@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yet"]={"yetu":[79819,3399,174095,8209]};

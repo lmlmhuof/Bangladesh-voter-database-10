@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tul"]={"tullaho":[25342,390392],"tulo":[98382,117836],"tulosi":[204675],"tulu":[232512,41362],"tuloshi":[265003]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:goj"]={"gojiroddino":[1897],"goju":[46136],"goji":[55135],"gojendro":[72106,312990],"gojjero":[73073],"gojolo":[82825],"gojaro":[118218],"gojatoro":[128410],"gojiuro":[159703,42407,34445,10254,765,13006,107940],"gojero":[265359,54102,39305],"gojjoro":[307373]};

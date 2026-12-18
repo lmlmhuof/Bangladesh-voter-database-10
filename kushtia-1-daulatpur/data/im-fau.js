@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fau"]={"faujiya":[208039,1213,26714,2346,11350,57861]};

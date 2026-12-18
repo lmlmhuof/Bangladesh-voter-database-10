@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:chr"]={"chrinnu":[8032,247714]};

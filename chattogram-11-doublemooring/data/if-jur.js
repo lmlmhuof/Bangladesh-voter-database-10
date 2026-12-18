@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jur"]={"jurano":[25550,86914,65910,33542],"jurono":[36307],"juro":[54933,127299,60055,224404],"jurobulo":[80407],"juroto":[130447],"juru":[177591,4508,168138,23964],"juragaji":[258780],"jura":[342190],"juresho":[357547],"juramo":[358712],"jurabo":[393668],"juroko":[446503],"jurohaso":[458127],"jurulo":[480113]};

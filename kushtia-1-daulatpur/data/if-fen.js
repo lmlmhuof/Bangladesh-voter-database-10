@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fen"]={"fentu":[140118,194440],"fentaro":[369058]};

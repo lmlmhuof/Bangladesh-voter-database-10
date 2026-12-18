@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:toj"]={"tojomulo":[7313],"toju":[21835,265047,35989,10292],"tojammelo":[43497,848,60771,63150,5766,60617,41188,184051],"tojomila":[161181],"tojahano":[206395],"tojjamulo":[290160],"toja":[367954],"tojomolo":[392321],"tojinuro":[440544,4540]};

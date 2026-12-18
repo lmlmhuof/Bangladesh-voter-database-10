@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lir"]={"liroda":[5142,71764,42358,25778,10110,96997],"lirono":[35890,3299,88631],"liromojano":[35892,9025],"lirosojano":[37546,24139,184198,4847,1771],"liromono":[42509,117446],"liroba":[61628],"liroshojano":[69485],"lira":[86691],"lirajano":[94582],"lirosha":[300941],"lirapi":[310804]};

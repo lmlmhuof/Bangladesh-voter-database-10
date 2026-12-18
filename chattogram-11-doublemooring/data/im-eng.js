@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eng"]={"engorahero":[514],"engorajunnecha":[16050],"enggaratuno":[72887],"engorajero":[80248,245275],"engorajo":[89986,92757,4087,126300,101700],"engogu":[95106],"engorajennecha":[109423],"engorajuno":[183709],"engogoma":[270763],"engograjo":[365384]};

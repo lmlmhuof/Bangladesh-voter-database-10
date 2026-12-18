@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:azt"]={"aztarujjamano":[70778]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:znd"]={"zndokaro":[357543,6185]};

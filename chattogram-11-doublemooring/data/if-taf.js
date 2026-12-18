@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:taf"]={"tafojjolo":[49371],"tafajjolo":[51868,16072,7023,41570,52178,45429,35402,24295,13993,65392,35795,9331,4253,7629,21800,16021,27983],"tafajolo":[96113],"tafajjalo":[110659],"tafijuro":[140309],"tafijo":[404322],"tafosiro":[416937],"tafoshekho":[460771],"tafochiro":[471769],"tafali":[487800]};

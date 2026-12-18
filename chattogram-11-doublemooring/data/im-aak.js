@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aak"]={"aakotaro":[367141,96318,25950]};

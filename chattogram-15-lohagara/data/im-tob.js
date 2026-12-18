@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tob"]={"tobijano":[7225],"tobija":[9580,25220,74035,36363,30015,33570,5080,2755,37347,138033],"tobiya":[30939],"tobachchono":[31865],"tobala":[39847],"tobalimunnisa":[164993],"tobila":[180571,109333],"tobijani":[273830],"toboti":[281374],"tobunnicha":[302383],"toba":[330888,65316,69464],"toborunnaharo":[352001,5546,30744,4368]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nao"]={"naochoba":[164818],"naojoba":[248370],"naomuno":[332169],"naoshino":[436577]};

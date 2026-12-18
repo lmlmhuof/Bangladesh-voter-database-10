@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tai"]={"taira":[92967],"taitulo":[154866,17719]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uic"]={"uichobo":[155632],"uichuro":[258580]};

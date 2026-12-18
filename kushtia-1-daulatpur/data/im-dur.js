@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dur"]={"duratono":[6133,1779],"durtijano":[33889],"durojano":[39110,50158,9172,111934,74688],"durga":[62921,255731,25756],"durgarani":[70379,126194],"durobala":[91774,437,1302,75141,53100],"duraiya":[111455],"duraiyara":[125743],"durojanonecha":[209770],"durujano":[279479],"durayo":[280065],"durai":[365669]};

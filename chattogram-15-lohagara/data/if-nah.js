@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nah"]={"naharo":[37929,28374,85996,15137],"naha":[104010,11951]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nuc"]={"nuchiha":[43848],"nuchoniyara":[102592],"nuchabbiha":[163860],"nuchorato":[310006,15413,3478,662,27487,15777,7821,10669,5546],"nuchorino":[372466],"nuchopiya":[383957],"nuchaiba":[384000]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sey"]={"seyodo":[46433,236565],"seyodulo":[57306,17297],"seyaro":[87614,128175],"seyanotullaho":[177835],"seyoro":[199101]};

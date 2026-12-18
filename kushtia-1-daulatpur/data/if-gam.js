@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gam"]={"gamaru":[249284],"gamarulo":[349868,32637]};

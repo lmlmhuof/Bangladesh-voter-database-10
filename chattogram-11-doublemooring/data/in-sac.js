@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sac"]={"sachibo":[1995],"sachingomongo":[45521],"sachiramo":[59704],"sachingo":[330089],"sachi":[431432],"sachorina":[463281]};

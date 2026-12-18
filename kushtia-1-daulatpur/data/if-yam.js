@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yam"]={"yamosero":[73419,7262],"yamochado":[130431],"yamiro":[367426]};

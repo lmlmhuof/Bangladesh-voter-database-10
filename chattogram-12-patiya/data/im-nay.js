@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nay"]={"nayema":[132467,80061],"nayemo":[133146,130398,9509],"nayoma":[134995,153166],"nayoko":[243994],"nayola":[332669],"nayona":[335748]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:art"]={"artho":[9217,69933,35227,36644,158464,62842,19844],"arttiko":[366867]};

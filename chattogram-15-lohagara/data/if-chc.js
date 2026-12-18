@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:chc"]={"chchofa":[1601,53738,2339,216725,8324,69666,14211,49700,37815,7085],"chchidiko":[26760,72548,42231],"chchoktaro":[32233],"chchopa":[32751,25730],"chchalamo":[38605,46017,23318,12158,64209,41596,121486],"chchokuro":[42988],"chchotboro":[116104],"chchafa":[256508],"chchoburo":[264930],"chchapa":[467569]};

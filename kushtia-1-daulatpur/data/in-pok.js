@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pok"]={"pokshi":[5848],"pokhina":[181854],"poke":[241632]};

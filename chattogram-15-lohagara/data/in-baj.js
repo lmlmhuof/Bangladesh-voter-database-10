@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:baj"]={"bajeka":[2678,206885],"bajedo":[83050],"bajekatulo":[134468],"bajega":[204564]};

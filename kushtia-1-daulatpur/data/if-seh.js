@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:seh"]={"sehero":[16730,140990,22306,128302,17830,74,4285],"sehedo":[325878],"seherulo":[365836]};

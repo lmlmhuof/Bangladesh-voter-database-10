@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lai"]={"laimolla":[19553],"laiso":[45876],"laimuna":[95543],"lai":[120747],"laicho":[145791,4835,6893,150474],"laila":[382081],"laijo":[402172],"laito":[426063]};

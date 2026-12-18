@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:biy"]={"biyalo":[20819],"biyajo":[27692,29682,1733,18047,38923,69615,11211,53851,1066,6000,50177],"biyariso":[44434,3763],"biyamo":[59645],"biyajulo":[90642,276612],"biyu":[132606],"biyado":[210119,53750],"biyajotulo":[228707],"biyasotulo":[311332],"biyaroddino":[354884],"biyadi":[366233]};

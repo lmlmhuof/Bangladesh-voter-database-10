@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lif"]={"lifajo":[73377,159996,134970],"lifotono":[298301,26155]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:air"]={"airo":[88888,125678],"aira":[93964,21808],"airono":[173693],"aironja":[174035],"airchcha":[219882],"airoja":[245283]};

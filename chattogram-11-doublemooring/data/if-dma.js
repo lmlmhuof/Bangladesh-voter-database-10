@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dma"]={"dmarika":[59352,13453,48790],"dmaro":[225631],"dmarojo":[407737],"dmarikana":[420948],"dmari":[451271]};

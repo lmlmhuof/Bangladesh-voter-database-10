@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lay"]={"layola":[51150,70330],"layeko":[153660,192953,2968]};

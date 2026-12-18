@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uya"]={"uyajelo":[26632],"uyaro":[40631,120174],"uyajo":[68651,18098,43567,68246,3596],"uyajilo":[73848],"uyado":[75853,9807],"uyalomeno":[134212],"uyakubo":[153756],"uyahedo":[180707],"uyachedo":[212987],"uyatobo":[279333],"uyajeto":[280471],"uyadudo":[292349],"uyadulo":[293333],"uyakedo":[343839,1708],"uyachino":[369366]};

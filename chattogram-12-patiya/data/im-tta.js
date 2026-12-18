@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tta"]={"ttacharyyo":[72756,50407,33055,20209,7079,843]};

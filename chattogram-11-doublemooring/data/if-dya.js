@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dya"]={"dyano":[35751]};

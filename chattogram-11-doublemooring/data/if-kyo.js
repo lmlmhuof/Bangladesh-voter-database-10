@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kyo"]={"kyochu":[14994],"kyo":[64033],"kyomongo":[92923,75279,7514,134],"kyojaipru":[159806],"kyosaongo":[289521],"kyojo":[315815],"kyosui":[330798],"kyosuipru":[352939],"kyoholapru":[391553],"kyojaila":[414856],"kyoksho":[415976],"kyokhui":[462557]};

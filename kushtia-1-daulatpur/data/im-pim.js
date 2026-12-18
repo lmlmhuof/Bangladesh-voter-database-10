@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pim"]={"pimela":[22440,475,1931,963],"pimuda":[27776]};

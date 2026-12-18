@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:boh"]={"bohomano":[16554,7986,228294],"bohoddaro":[90064,52603,252912],"bohiduro":[98641],"bohoromi":[108010,394,392,5104,207289,63091,61057]};

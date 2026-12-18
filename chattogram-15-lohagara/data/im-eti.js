@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eti"]={"etimunnicha":[1793],"etima":[92983,25510,11261,145011]};

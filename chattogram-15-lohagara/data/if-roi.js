@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:roi"]={"roikontu":[99458],"roicho":[115450,5852,68500],"roichano":[135611],"roiso":[157539],"roimucho":[236281]};

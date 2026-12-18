@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rat"]={"rataiya":[36581],"ratu":[79335,53239],"ratomoni":[129744],"ratto":[210812],"ratulo":[272473,18931,114084,38265],"ratoya":[295708]};

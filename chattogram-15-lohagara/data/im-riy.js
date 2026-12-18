@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:riy"]={"riyajo":[15095,186562],"riyano":[112647],"riyala":[146987],"riyado":[188507],"riyiya":[222585,8665,96945,44741],"riyaja":[317475],"riyadulo":[397980],"riya":[486201,174]};

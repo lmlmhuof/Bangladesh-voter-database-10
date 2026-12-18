@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:myo"]={"myonoshono":[116563],"myohendro":[233844]};

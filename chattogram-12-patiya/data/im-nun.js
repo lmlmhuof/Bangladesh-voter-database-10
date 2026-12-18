@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nun"]={"nuni":[7780,1,1919],"nunochuma":[15173,237969],"nuno":[33699],"nunibola":[57737],"nununnaharo":[89380,195722],"nunu":[90230,50479,177469],"nunotajo":[123990,16744,14426],"nuntu":[164798],"nunosu":[242186],"nunaibala":[322182],"nunonecha":[324789]};

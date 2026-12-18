@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kuc"]={"kuchiya":[15540,67262,70708,6405,151877],"kuchimono":[24581,60836],"kuchotiya":[29376],"kucheda":[99009,29688,64318,11196,119571],"kuchirono":[112556],"kuchotiri":[134186,1572],"kuchotira":[137714],"kuchibala":[178944],"kucha":[267038],"kuchiyara":[272924,88417],"kuchoma":[298408]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:umm"]={"ummoro":[16415,93894,72398,104248,69],"ummedo":[75266,417084],"umme":[110209],"ummoto":[270338,35403],"ummeto":[288826]};

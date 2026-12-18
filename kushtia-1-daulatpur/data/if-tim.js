@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tim"]={"timulo":[192768,17323]};

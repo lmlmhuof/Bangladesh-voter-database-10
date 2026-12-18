@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tba"]={"tbahera":[141099,271393],"tbahorino":[280160],"tbaiyyibaho":[366788],"tbaha":[412148,67265,18520,5804]};

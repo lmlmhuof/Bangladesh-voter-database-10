@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osm"]={"osmika":[226630]};

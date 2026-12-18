@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yur"]={"yuresho":[30600],"yuripodo":[79131]};

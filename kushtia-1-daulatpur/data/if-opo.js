@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opo"]={"oporupo":[25728,119737,20982,720,359,100284],"oporuko":[33346],"oporifo":[41797],"opomano":[53393],"opoharo":[93542],"oporupa":[314326]};

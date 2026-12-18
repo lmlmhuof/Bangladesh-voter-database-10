@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:elu"]={"elu":[70683,59322,2564,43339,77845,57815,84065],"elumiya":[175774]};

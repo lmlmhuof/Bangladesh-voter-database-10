@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tof"]={"tofi":[16316],"tofura":[53655,11096,12989,15925,57065,1916,2358,48808,56117,21919,27727,2575],"tofurinnecha":[101079],"tofurunnecha":[129986],"tofojano":[169275],"tofuruno":[185700],"tofaro":[242002],"tofa":[244650]};

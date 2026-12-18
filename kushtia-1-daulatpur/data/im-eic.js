@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eic"]={"eicha":[353169,31060]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:muy"]={"muyido":[121066],"muyajjemo":[159618],"muyidulo":[213463],"muyaharo":[236350],"muyoyammilulo":[365183],"muyinulo":[394040]};

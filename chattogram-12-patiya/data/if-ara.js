@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ara"]={"arafo":[46540],"ara":[63203,20410],"arapodo":[115677],"aradhono":[253244],"arafato":[267201]};

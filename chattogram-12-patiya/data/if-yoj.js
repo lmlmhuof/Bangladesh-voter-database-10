@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yoj"]={"yojneshboro":[7654,972,26648,14889,3724,367,13855,6361,13333,2779,103,26599,19489,15044,9377,286,6560,1657,4039,20893,88025,17711],"yojnesboro":[28060,389,11144,221869],"yojnoshboro":[49426],"yojbeshboro":[49792],"yojeshboro":[67743],"yojnegoshboro":[104086],"yojnemboro":[137713],"yojneroshboro":[277342]};

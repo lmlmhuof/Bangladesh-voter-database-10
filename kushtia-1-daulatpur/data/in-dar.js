@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dar"]={"darojelo":[30345],"darajulo":[33318],"darogali":[38917],"daro":[54113],"darajo":[102936,43194],"darjina":[139167],"daripo":[147752],"daroga":[159511],"darogo":[236856],"daroda":[244624,87200,14633],"daruso":[281894],"darodaro":[294842],"darudo":[345892]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gau"]={"gauchiya":[15911,154676,5490,18355,138398,95533],"gausiya":[421747]};

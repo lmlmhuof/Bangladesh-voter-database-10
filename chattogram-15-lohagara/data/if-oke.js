@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oke"]={"okendro":[55724,23696,20407,58218,70432,159425],"okendu":[68619],"okendo":[71813]};

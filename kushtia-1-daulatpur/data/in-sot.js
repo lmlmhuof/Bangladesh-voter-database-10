@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:sot"]={"sotyeno":[7105,6008,124674,41710,20915],"sotolebo":[17101],"sotyojano":[28143,211279,52398],"sotirulo":[35983],"soteno":[60738],"sotyo":[75768,214903],"sota":[104760],"sotobhanu":[170024],"sottoro":[179049],"sotyodaso":[193124],"sotota":[201212],"sotobanu":[246350],"sotyobano":[253103],"sotyojito":[379950]};

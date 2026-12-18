@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aya"]={"ayatulo":[8245,253850,71764],"ayado":[77675,36270,73429,20857],"ayatullaho":[161267,65896,68128],"ayatulla":[207887],"ayaharo":[213048],"ayato":[220055,66284],"ayarulo":[299731],"ayabulo":[325489]};

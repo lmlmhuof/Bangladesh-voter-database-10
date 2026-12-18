@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sin"]={"sina":[26316],"singoho":[43045,336023],"sinoma":[54763],"sinara":[61850,124050],"sinta":[73324],"sinduro":[85795,138140,150849],"sineka":[108674],"sinuyara":[166273,223603],"siniyara":[234735],"sinoduro":[243579],"siniya":[305187,375],"sinoti":[331190]};

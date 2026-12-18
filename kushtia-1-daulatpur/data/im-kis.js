@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kis"]={"kishori":[127436,35497,117957,444],"kisometara":[147138],"kisundori":[206022,39671],"kishora":[258017,90257],"kishoyaro":[388839]};

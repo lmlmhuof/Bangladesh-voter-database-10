@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kmi"]={"kmishtina":[209694],"kmishtofaro":[221583,171938],"kmiyaro":[267459],"kmistofaro":[392589]};

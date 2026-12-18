@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:net"]={"netro":[80810,155037,30122,154413],"netrobindu":[358828]};

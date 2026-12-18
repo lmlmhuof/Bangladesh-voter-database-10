@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mmo"]={"mmotajo":[109600],"mmoto":[150703,30570,147693]};

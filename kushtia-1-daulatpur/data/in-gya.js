@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gya"]={"gyano":[31405,140508,4518,64556,148813],"gyanda":[38518],"gyaloda":[64352],"gyanoda":[157390,20556],"gyani":[193553],"gyathi":[355052]};

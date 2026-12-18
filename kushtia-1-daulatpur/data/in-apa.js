@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:apa"]={"apano":[20697,13297,158359],"apango":[120589,117297]};

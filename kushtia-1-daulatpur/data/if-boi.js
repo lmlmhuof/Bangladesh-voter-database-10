@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:boi"]={"boidyonatho":[20240,237769,26524,21610],"boimoddino":[98963],"boinoddino":[106634,3137,35404,74676,9527],"boidiyaro":[181758,31364],"boiragi":[231431],"boijo":[246942],"boitullaho":[259898],"boinouddino":[292987],"boino":[302151],"boitulo":[317053],"boinoddi":[323976]};

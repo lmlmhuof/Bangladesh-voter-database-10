@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tur"]={"turi":[10964,177731],"turki":[36322,71911],"turoshi":[44821,1503,127740,19756],"turu":[165307]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nod"]={"nodiya":[124509,167576],"nodi":[183109,23322,1524,74188,66359]};

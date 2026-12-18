@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bad"]={"bade":[6408],"badoli":[14957,65162,63497,310,2842,128263,17695,15945],"badosha":[22455,218187,59146],"badoi":[55654,2957,5858,172680],"badolo":[86192],"badola":[97847],"badoii":[174646],"badu":[190941],"badhika":[205168,5416],"badoshaho":[246423],"badi":[290439],"badononicha":[312720],"badoshajadi":[320042,64]};

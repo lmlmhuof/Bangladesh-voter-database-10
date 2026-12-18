@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ora"]={"ora":[22042,1371,9001,69217],"oramiya":[46162]};

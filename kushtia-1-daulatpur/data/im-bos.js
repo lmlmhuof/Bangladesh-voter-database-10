@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:bos"]={"bosirono":[17313,117386,18124,9436],"bosonoyara":[19505],"boshela":[44662],"bosuna":[83428,115111,66586,100393],"bosena":[138402],"boshono":[173317],"bosujano":[189361],"boshironnesa":[202064],"bosori":[210187,75663,24818,80493],"bosomoti":[342836]};

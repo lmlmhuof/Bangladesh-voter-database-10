@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:auc"]={"auchano":[444901]};

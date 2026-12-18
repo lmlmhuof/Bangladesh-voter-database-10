@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:key"]={"keyamoto":[46402],"keyafu":[57013],"keyomo":[138002,8352],"keyayoto":[139698]};
